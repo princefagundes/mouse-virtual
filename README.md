@@ -4,7 +4,7 @@ Um protótipo de mouse virtual desenvolvido em C para o PlayStation 2, utilizand
 
 O projeto transforma o controle do PlayStation 2 em um dispositivo apontador, permitindo movimentar um cursor pela tela e interagir com elementos de demonstração por meio de cliques e seleção retangular.
 
-![Mouse Virtual PS2](mouse-virtual.png)
+![Mouse Virtual PS2](assets/mouse-virtual.png)
 
 
 ## Recursos atuais
